@@ -1,0 +1,5 @@
+Target Framework: Our target framework is PC. This is the easiest frameworks to work, We do not need to worry about screen size, resolution or any modifications regarding user usability.
+
+Layout: We chose green background, in the top of page, there is a paragraph to explain how play this game. in the center of page, there are four columns. we have remove, move and play again button. play again button clears the board and redirects them to a new board. remove button removes a card. move button asks user to enter two column and moves the card to the desired column. In the bottom of page, there is a cards image, that is deal button.
+
+User: Our target user is someone who feels boring. Their age range can vary from 6-100. Anyone who can operate a computer can play this game, so their knowledge of computer can vary.
