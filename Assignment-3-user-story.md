@@ -12,7 +12,7 @@ Conversation:
 
 -The game logic (such as remove and move) should work for both decks. 
 
-Confirmation: The user story is considered completed. the users can pick between the two deck games which they like to play. both two work. 
+Confirmation: The user story is considered completed if the users could choose which deck they want to play with at the beginning of the game. Besides, these two games should have correct game logic.
 
 US Deck class and Spanish Deck class - wang,zhaoheng
 
