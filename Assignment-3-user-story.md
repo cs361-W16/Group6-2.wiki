@@ -11,7 +11,10 @@ Conversation:
 Confirmation: The user story is considered completed. the users can pick between the two deck games which they like to play. both two work. 
 
 US Deck class and Spanish Deck class - wang,zhaoheng
+
 Jason and JQuery functions - HouPoc 
+
 Webpage add require - arthurliu123
+
 webpage layout - zhengxiaoyong
 
